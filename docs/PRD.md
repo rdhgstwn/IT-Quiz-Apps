@@ -1,6 +1,6 @@
 # PRD — IT Quiz (v1.0 Flutter Rebuild)
 
-Dokumen ini menjadi kontrak **Tahap 1** (`mobile-app-blueprint`) untuk membangun ulang proyek legacy `IT-Quiz-Apps` (Android Java/XML) menjadi aplikasi cross-platform **Android & iOS** menggunakan **Flutter + Riverpod + GoRouter**, sekaligus melatih pola arsitektur untuk **EduSmart Mobile**.
+Dokumen spesifikasi produk v1.0 untuk membangun ulang `IT-Quiz-Apps` (sebelumnya Android Native Java/XML) menjadi aplikasi kuis lintas platform **Android & iOS** menggunakan **Flutter + Riverpod + GoRouter**.
 
 ---
 

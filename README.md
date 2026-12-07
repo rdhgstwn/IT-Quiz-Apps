@@ -1,54 +1,69 @@
-# IT Quiz (Flutter — Android & iOS)
+# IT Quiz
 
-Aplikasi kuis pengetahuan dasar Teknologi Informasi (20 soal pilihan ganda) lintas platform **Android & iOS**, dibangun ulang menggunakan **Flutter + Riverpod + GoRouter** mengikuti playbook [mobile-app-blueprint](https://github.com/rdhgstwn/mobile-app-blueprint).
-
-> **Arsip Versi Lama:** Kode proyek awal berbasis Android Native (Java + XML) tetap tersimpan utuh di branch `legacy-java` (`git checkout legacy-java`).
+Aplikasi kuis pengetahuan dasar Teknologi Informasi berbasis **Flutter (Android & iOS)** yang berjalan 100% offline. Menyediakan 20 soal pilihan ganda terstruktur, penyimpanan draf otomatis, pembahasan lengkap untuk setiap soal, riwayat skor lokal, serta dukungan tema Terang dan Gelap adaptif.
 
 ---
 
-## Fitur Utama (v1.0)
+## Pratinjau Aplikasi
 
-- **20 Soal IT Terstruktur & Terkurasi:** Disimpan terpisah di [assets/data/questions.json](./assets/data/questions.json) dengan ID bertipe (`questionId` & `optionId`), kategori, dan pembahasan per soal — seluruh typo dan kunci jawaban versi lama telah diperbaiki.
-- **Anti-Crash & Validasi Jawaban:** Tidak lagi *force close* ketika ada soal kosong. Saat menekan **Kirim Jawaban** dengan soal tersisa, dialog konfirmasi memberi pilihan melompat langsung ke soal kosong pertama atau tetap mengirim.
-- **Draf Otomatis Lokal (Offline-First):** Setiap pilihan langsung tersimpan ke penyimpanan lokal sehingga aman saat layar diputar atau aplikasi ditutup mendadak, lengkap dengan kartu **Lanjutkan Draf** di beranda dan konfirmasi tombol Back (`PopScope`).
-- **Navigator 20 Soal:** *Bottom sheet* daftar nomor soal untuk memantau progres terjawab dan berpindah cepat ke soal mana pun.
-- **Hasil, Pembahasan, & Riwayat Skor:** Menampilkan skor `0–100`, predikat (*Sangat Baik*, *Bagus*, *Perlu Latihan Lagi*), ringkasan benar/salah/kosong, ulasan tiap soal beserta penjelasannya, serta halaman **Riwayat Skor** dengan 4 kontrak state (`Loading`, `Empty`, `Error`, `Populated`).
-- **Light & Dark Mode Adaptif:** Semantic theme tokens Material 3 dengan pilihan *Sistem / Terang / Gelap* persisten, layout responsif HP kecil (`360dp`) hingga Tablet (`680dp` max-width), dan lolos uji *text scaling* `1.5x`.
+| Beranda | Pengerjaan Kuis | Navigator Soal | Hasil & Pembahasan |
+| :---: | :---: | :---: | :---: |
+| ![Beranda](./docs/screenshots/home.png) | ![Pengerjaan Kuis](./docs/screenshots/quiz.png) | ![Navigator Soal](./docs/screenshots/navigator.png) | ![Hasil dan Pembahasan](./docs/screenshots/result.png) |
+
+---
+
+## Fitur Utama
+
+- **20 Soal IT Terkurasi (Offline):** Disimpan terpisah dalam format JSON terstruktur ([assets/data/questions.json](./assets/data/questions.json)) dengan kategori, kunci jawaban berbasis ID (`optionId`), dan penjelasan singkat di setiap nomor.
+- **Draf Otomatis & Perlindungan Progres:** Setiap jawaban langsung tersimpan lokal sehingga aman saat rotasi layar atau aplikasi ditutup mendadak. Tersedia kartu **Lanjutkan Draf** di beranda dan konfirmasi saat menekan tombol *Back* (`PopScope`).
+- **Navigator 20 Soal & Validasi Kirim:** *Bottom sheet* daftar nomor memudahkan lompat antar soal. Jika masih ada soal kosong saat mengirim, dialog konfirmasi memberi pilihan melompat ke soal kosong pertama atau tetap mengirim.
+- **Skor, Pembahasan, & Riwayat Lokal:** Menampilkan skor `0–100`, predikat (*Sangat Baik*, *Bagus*, *Perlu Latihan Lagi*), rincian benar/salah/kosong, ulasan pembahasan per soal, serta halaman **Riwayat Skor** yang dapat dibuka kembali kapan saja.
+- **Tema Adaptif & Responsif:** Mendukung **Sistem / Terang / Gelap** persisten dengan *semantic color tokens* Material 3, aman pada layar HP kecil (`360 dp`) hingga Tablet (`max-width 680 dp`), dan tahan pembesaran font sistem `1.5x`.
+
+---
+
+## Cakupan Materi (20 Soal)
+
+| Kategori | Jumlah Soal |
+| :--- | :---: |
+| Sistem Operasi | 5 |
+| Jaringan Komputer | 4 |
+| Perangkat Keras | 2 |
+| Pemrograman | 2 |
+| Administrasi Server | 2 |
+| Sejarah IT | 2 |
+| Dasar Komputer | 1 |
+| Perangkat Lunak | 1 |
+| Basis Data | 1 |
 
 ---
 
 ## Tech Stack & Arsitektur
 
-- **Framework:** Flutter `3.50+` / Dart `3` (`package:material_ui/material_ui.dart`)
+- **Framework:** Flutter `3.50+` & Dart `3` (`material_ui`)
 - **State Management:** `flutter_riverpod` (`Notifier` & `AsyncNotifier`)
 - **Navigasi:** `go_router`
-- **Persistensi Lokal:** `shared_preferences` (draf kuis, riwayat skor, preferensi tema)
-- **Linting & Testing:** `flutter_lints` ketat (`strict-casts`, `strict-inference`, `avoid_print`) + Unit & Widget Tests
-
-### Struktur Folder (*Feature-First Clean Architecture*)
+- **Penyimpanan Lokal:** `shared_preferences`
+- **Arsitektur:** *Feature-First Clean Architecture* (memisahkan layer `domain`, `data`, dan `presentation`)
 
 ```text
 IT-Quiz-Apps/
-├── docs/
-│   └── PRD.md                        # Mini-PRD v1.0, Screen Map, Offline Matrix, & Domain Contract
 ├── assets/
-│   ├── data/questions.json           # Bank 20 soal IT terstruktur + pembahasan
-│   └── images/logo.png               # Aset logo aplikasi
+│   ├── data/questions.json         # Bank 20 soal IT beserta pembahasan
+│   └── images/logo.png             # Aset logo aplikasi
+├── docs/
+│   ├── PRD.md                      # Spesifikasi produk, alur layar, & kontrak domain
+│   └── screenshots/                # Tangkapan layar aplikasi
 ├── lib/
-│   ├── main.dart                     # Entry point & bootstrap ProviderScope
-│   ├── app/
-│   │   ├── app.dart                  # Root MaterialApp.router (Light/Dark theme)
-│   │   └── router/app_router.dart    # Route table (/, /quiz, /result, /history)
-│   ├── core/
-│   │   ├── theme/                    # Semantic color tokens, spacing, & AppTheme
-│   │   └── utils/                    # Formatter tanggal lokal
+│   ├── main.dart                   # Entry point & inisialisasi ProviderScope
+│   ├── app/                        # Root MaterialApp.router & konfigurasi GoRouter
+│   ├── core/                       # Semantic theme tokens (Light/Dark), spacing, formatter
 │   ├── features/
-│   │   ├── quiz/                     # domain (entities, scorer, repo) -> data -> presentation
-│   │   ├── history/                  # Riwayat percobaan kuis (4-state UI)
-│   │   └── settings/                 # Pengaturan tema persisten
-│   └── shared/widgets/               # Komponen reusable (AppStateView, ResponsiveContainer)
-├── test/                             # Unit tests (QuizScorer, JSON integrity) & Widget tests
-└── .vscode/                          # Rekomendasi ekstensi Open VSX, format-on-save, & launch profile
+│   │   ├── quiz/                   # domain (entities, scorer, repo) -> data -> presentation
+│   │   ├── history/                # Halaman riwayat skor (Loading/Empty/Error/Data)
+│   │   └── settings/               # Pengaturan tema persisten
+│   └── shared/widgets/             # Komponen reusable (AppStateView, ResponsiveContainer)
+└── test/                           # Unit tests & Widget tests
 ```
 
 ---
@@ -57,41 +72,48 @@ IT-Quiz-Apps/
 
 ### Prasyarat
 - Flutter SDK `3.50+` & Dart `3.5+`
-- Android SDK + JDK 17/21 (untuk target Android) atau Xcode/CI macOS (untuk target iOS)
+- Android SDK + JDK 17/21 (untuk build/emulator Android) atau Xcode (untuk target iOS)
 
 ### Instalasi & Jalankan
 ```bash
-# 1. Pasang dependensi
+git clone https://github.com/rdhgstwn/IT-Quiz-Apps.git
+cd IT-Quiz-Apps
 flutter pub get
-
-# 2. Jalankan di emulator atau perangkat terhubung
 flutter run
-
-# Atau pilih perangkat spesifik
-flutter devices
-flutter run -d emulator-5554
 ```
 
-### Build APK
+### Build Android
 ```bash
 # Debug APK
 flutter build apk --debug
 
-# Release App Bundle (dengan obfuscation)
+# Release App Bundle (Play Store)
 flutter build appbundle --release --obfuscate --split-debug-info=build/symbols/android
 ```
 
 ---
 
-## Verifikasi Kualitas (*Definition of Done*)
+## Pengujian & Kualitas Kode
 
 ```bash
+# Format kode Dart
 dart format --output=none --set-exit-if-changed lib test
+
+# Analisis statis (strict casts, inference, & lint rules)
 flutter analyze
+
+# Jalankan seluruh Unit Test & Widget Test
 flutter test
 ```
 
-Seluruh pengujian mencakup:
-- **Unit Test (`QuizScorer`):** Skor penuh `100`, batas predikat (`80`/`60`), dan keamanan soal kosong / `optionId` tidak valid.
-- **Asset Integrity Test:** Memastikan `questions.json` selalu berisi 20 soal valid, kunci jawaban cocok dengan opsi, dan bebas typo lama.
-- **Widget Test:** Alur kuis end-to-end, dialog validasi soal kosong, *empty state* riwayat, Dark Mode, serta uji tanpa overflow pada layar `360×640` dengan *text scale* `1.5x`.
+Cakupan pengujian otomatis meliputi:
+- **Unit Test (`QuizScorer`):** Perhitungan skor `0–100`, batas predikat (`80`/`60`), serta keamanan data kosong atau `optionId` tidak valid.
+- **Asset Integrity Test:** Validasi struktur 20 soal, keunikan ID, kesesuaian `correctOptionId`, dan kelengkapan pembahasan pada `questions.json`.
+- **Widget Test:** Alur pengerjaan kuis, dialog validasi soal kosong, *empty state* riwayat, Dark Mode, serta uji tata letak tanpa overflow pada ukuran `360×640` dengan *text scale* `1.5x`.
+
+---
+
+## Riwayat Versi
+
+- **`main` (v1.0 — Flutter):** Implementasi lintas platform Android & iOS dengan Riverpod, GoRouter, draf lokal, pembahasan, riwayat skor, dan Dark Mode.
+- **`legacy-java` (v0.x — Android Native Java/XML):** Versi awal proyek yang diarsipkan pada branch `legacy-java` (`git checkout legacy-java`).
