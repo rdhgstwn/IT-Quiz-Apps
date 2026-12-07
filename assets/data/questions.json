@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q01",
+    "number": 1,
+    "category": "Dasar Komputer",
+    "prompt": "Input Device, Processor, dan Output Device merupakan komponen dari ....",
+    "options": [
+      { "id": "a", "label": "Prinsip kerja komputer" },
+      { "id": "b", "label": "Nama komputer" },
+      { "id": "c", "label": "Jenis komputer" },
+      { "id": "d", "label": "Sistem komputer" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Sistem komputer terdiri dari komponen perangkat keras (input, proses, output, penyimpanan), perangkat lunak, dan pengguna."
+  },
+  {
+    "id": "q02",
+    "number": 2,
+    "category": "Perangkat Keras",
+    "prompt": "Berikut salah satu perangkat output dari komputer adalah ....",
+    "options": [
+      { "id": "a", "label": "Mouse" },
+      { "id": "b", "label": "Keyboard" },
+      { "id": "c", "label": "Monitor" },
+      { "id": "d", "label": "CPU" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Monitor menampilkan hasil pemrosesan komputer secara visual. Mouse dan keyboard adalah perangkat input, sedangkan CPU adalah pemroses."
+  },
+  {
+    "id": "q03",
+    "number": 3,
+    "category": "Perangkat Lunak",
+    "prompt": "Berikut program pengolah kata adalah ....",
+    "options": [
+      { "id": "a", "label": "Microsoft PowerPoint" },
+      { "id": "b", "label": "Microsoft Excel" },
+      { "id": "c", "label": "Microsoft Word" },
+      { "id": "d", "label": "Paint" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Microsoft Word adalah aplikasi pengolah kata (word processor), sedangkan Excel untuk lembar kerja dan PowerPoint untuk presentasi."
+  },
+  {
+    "id": "q04",
+    "number": 4,
+    "category": "Sejarah IT",
+    "prompt": "Salah satu pendiri Google adalah ....",
+    "options": [
+      { "id": "a", "label": "Larry Page" },
+      { "id": "b", "label": "Bill Gates" },
+      { "id": "c", "label": "Alexander Graham Bell" },
+      { "id": "d", "label": "Mark Zuckerberg" }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Google didirikan pada tahun 1998 oleh Larry Page dan Sergey Brin saat keduanya menjadi mahasiswa doktoral di Stanford."
+  },
+  {
+    "id": "q05",
+    "number": 5,
+    "category": "Sejarah IT",
+    "prompt": "Tokoh yang dikenal sebagai perintis cikal bakal komputer adalah ....",
+    "options": [
+      { "id": "a", "label": "Karl Benz" },
+      { "id": "b", "label": "Charles Babbage" },
+      { "id": "c", "label": "Mark Zuckerberg" },
+      { "id": "d", "label": "Bill Gates" }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Charles Babbage merancang Analytical Engine, mesin komputasi mekanis yang menjadi dasar konsep komputer modern."
+  },
+  {
+    "id": "q06",
+    "number": 6,
+    "category": "Sistem Operasi",
+    "prompt": "Di bawah ini adalah Operating System (sistem operasi), kecuali ....",
+    "options": [
+      { "id": "a", "label": "Windows" },
+      { "id": "b", "label": "Linux" },
+      { "id": "c", "label": "Unix" },
+      { "id": "d", "label": "PHP" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "PHP adalah bahasa pemrograman sisi server, bukan sistem operasi. Windows, Linux, dan Unix merupakan sistem operasi."
+  },
+  {
+    "id": "q07",
+    "number": 7,
+    "category": "Pemrograman",
+    "prompt": "Di bawah ini adalah editor atau IDE untuk membuat program, kecuali ....",
+    "options": [
+      { "id": "a", "label": "Embarcadero RAD Studio" },
+      { "id": "b", "label": "Visual Studio Code" },
+      { "id": "c", "label": "Control Panel" },
+      { "id": "d", "label": "Android Studio" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Control Panel adalah utilitas pengaturan sistem pada Windows, bukan editor kode ataupun IDE."
+  },
+  {
+    "id": "q08",
+    "number": 8,
+    "category": "Pemrograman",
+    "prompt": "Apa kepanjangan dari PHP?",
+    "options": [
+      { "id": "a", "label": "Pemberi Harapan Palsu" },
+      { "id": "b", "label": "Hypertext Preprocessor" },
+      { "id": "c", "label": "Web Text Processor" },
+      { "id": "d", "label": "Markup Language" }
+    ],
+    "correctOptionId": "b",
+    "explanation": "PHP merupakan akronim rekursif dari PHP: Hypertext Preprocessor, bahasa skrip populer untuk pengembangan web backend."
+  },
+  {
+    "id": "q09",
+    "number": 9,
+    "category": "Perangkat Keras",
+    "prompt": "Perangkat keras yang berfungsi untuk menyimpan data secara permanen adalah ....",
+    "options": [
+      { "id": "a", "label": "VGA Card" },
+      { "id": "b", "label": "Processor" },
+      { "id": "c", "label": "Sound Card" },
+      { "id": "d", "label": "Hard disk" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Hard disk (HDD) maupun SSD berfungsi sebagai media penyimpanan data non-volatile (permanen) pada komputer."
+  },
+  {
+    "id": "q10",
+    "number": 10,
+    "category": "Basis Data",
+    "prompt": "Perintah SQL \"SELECT * FROM nama_table;\" berfungsi untuk ....",
+    "options": [
+      { "id": "a", "label": "Menampilkan deskripsi tabel" },
+      { "id": "b", "label": "Mengubah data" },
+      { "id": "c", "label": "Menghapus database" },
+      { "id": "d", "label": "Menampilkan data" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Perintah SELECT mengambil dan menampilkan seluruh kolom (*) serta baris data dari tabel yang dituju."
+  },
+  {
+    "id": "q11",
+    "number": 11,
+    "category": "Jaringan Komputer",
+    "prompt": "Jika alamat IP tujuan tidak merespons perintah ping dalam jaringan, pesan yang muncul adalah ....",
+    "options": [
+      { "id": "a", "label": "Request timed out" },
+      { "id": "b", "label": "Data pending" },
+      { "id": "c", "label": "Time to live" },
+      { "id": "d", "label": "Reply for all" }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Request timed out menandakan paket ICMP echo request tidak mendapat balasan dalam batas waktu tunggu."
+  },
+  {
+    "id": "q12",
+    "number": 12,
+    "category": "Jaringan Komputer",
+    "prompt": "Skema desain pembangunan sebuah jaringan komputer dikenal dengan istilah ....",
+    "options": [
+      { "id": "a", "label": "Media transmisi" },
+      { "id": "b", "label": "Topologi" },
+      { "id": "c", "label": "Geografi" },
+      { "id": "d", "label": "Skalabilitas" }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Topologi jaringan menggambarkan tata letak fisik maupun logis hubungan antarperangkat (misalnya star, bus, ring, atau mesh)."
+  },
+  {
+    "id": "q13",
+    "number": 13,
+    "category": "Sistem Operasi",
+    "prompt": "Yang bukan merupakan distribusi sistem operasi berbasis Linux adalah ....",
+    "options": [
+      { "id": "a", "label": "Red Hat" },
+      { "id": "b", "label": "Debian" },
+      { "id": "c", "label": "Caldera" },
+      { "id": "d", "label": "Fortran" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Fortran adalah bahasa pemrograman untuk komputasi ilmiah dan numerik, bukan distribusi Linux."
+  },
+  {
+    "id": "q14",
+    "number": 14,
+    "category": "Jaringan Komputer",
+    "prompt": "Perintah untuk melihat konfigurasi IP yang terpasang pada sistem operasi Windows adalah ....",
+    "options": [
+      { "id": "a", "label": "lsconfig" },
+      { "id": "b", "label": "ipconfig" },
+      { "id": "c", "label": "ifconfig" },
+      { "id": "d", "label": "cpconfig" }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Windows menggunakan perintah ipconfig di Command Prompt/PowerShell, sedangkan sistem Unix/Linux memakai ip addr atau ifconfig."
+  },
+  {
+    "id": "q15",
+    "number": 15,
+    "category": "Sistem Operasi",
+    "prompt": "Kemampuan sistem operasi untuk menjalankan beberapa proses dalam waktu bersamaan disebut ....",
+    "options": [
+      { "id": "a", "label": "Multiuser" },
+      { "id": "b", "label": "Pipelining" },
+      { "id": "c", "label": "Threading" },
+      { "id": "d", "label": "Multitasking" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Multitasking memungkinkan sistem operasi mengeksekusi beberapa tugas/aplikasi secara bersamaan dengan penjadwalan CPU."
+  },
+  {
+    "id": "q16",
+    "number": 16,
+    "category": "Sistem Operasi",
+    "prompt": "Linux dapat digunakan oleh lebih dari satu pengguna yang masuk ke dalam sistem pada saat bersamaan. Istilah tersebut adalah ....",
+    "options": [
+      { "id": "a", "label": "Multiuser" },
+      { "id": "b", "label": "Multilevel" },
+      { "id": "c", "label": "Multipeople" },
+      { "id": "d", "label": "Multimaker" }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Sistem multiuser mendukung beberapa akun pengguna terpisah yang dapat mengakses sumber daya sistem secara bersamaan."
+  },
+  {
+    "id": "q17",
+    "number": 17,
+    "category": "Administrasi Server",
+    "prompt": "Layanan server yang memungkinkan sistem berbasis Unix/Linux melakukan berbagi berkas dengan sistem berbasis Windows adalah ....",
+    "options": [
+      { "id": "a", "label": "Samba" },
+      { "id": "b", "label": "Apache" },
+      { "id": "c", "label": "SquirrelMail" },
+      { "id": "d", "label": "Proxy" }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Samba mengimplementasikan protokol SMB/CIFS sehingga mesin Linux/Unix dapat berbagi berkas dan printer dengan Windows."
+  },
+  {
+    "id": "q18",
+    "number": 18,
+    "category": "Administrasi Server",
+    "prompt": "Perangkat lunak proxy server yang populer pada sistem Linux/Unix adalah ....",
+    "options": [
+      { "id": "a", "label": "Samba" },
+      { "id": "b", "label": "Apache" },
+      { "id": "c", "label": "Squid" },
+      { "id": "d", "label": "Proxylite" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Squid adalah perangkat lunak caching dan forwarding proxy server open-source yang banyak digunakan di jaringan Linux/Unix."
+  },
+  {
+    "id": "q19",
+    "number": 19,
+    "category": "Jaringan Komputer",
+    "prompt": "Kondisi tabrakan paket data ketika dua perangkat mengirim data bersamaan pada media jaringan bersama (seperti Hub) disebut ....",
+    "options": [
+      { "id": "a", "label": "Commission" },
+      { "id": "b", "label": "Traffic jump" },
+      { "id": "c", "label": "Stack" },
+      { "id": "d", "label": "Collision" }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Collision terjadi saat dua node mengirim sinyal bersamaan pada satu collision domain (misalnya jaringan Ethernet half-duplex melalui Hub)."
+  },
+  {
+    "id": "q20",
+    "number": 20,
+    "category": "Sistem Operasi",
+    "prompt": "Microsoft Windows merupakan sistem operasi komputer berbasis ....",
+    "options": [
+      { "id": "a", "label": "Picture User Interface" },
+      { "id": "b", "label": "Text User Interface" },
+      { "id": "c", "label": "Graphical User Interface" },
+      { "id": "d", "label": "Graphic and Picture Interface" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Windows mengandalkan Graphical User Interface (GUI) berupa jendela, ikon, dan menu agar pengguna berinteraksi secara visual."
+  }
+]
