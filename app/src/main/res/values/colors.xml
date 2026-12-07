@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="variant_color">#D48166</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="secondary_color">#E6E2DD</color>
-    <color name="primary_color">#373A36</color>
-</resources>
