@@ -4,10 +4,13 @@
 *.pyc
 *.swp
 .DS_Store
+Thumbs.db
 .atom/
+.build/
 .buildlog/
 .history
 .svn/
+.swiftpm/
 migrate_working_dir/
 
 # IntelliJ / Android Studio
@@ -16,36 +19,34 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# Flutter / Dart
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
+.widget_preview/
 /build/
-coverage/
+/coverage/
 
-# Android local & signing secrets
+# Symbolication & Obfuscation artifacts
+app.*.symbols
+app.*.map.json
+
+# Android Studio build outputs & local/signing secrets
+/android/app/debug
+/android/app/profile
+/android/app/release
 android/local.properties
 android/key.properties
-android/**/*.jks
-android/**/*.keystore
-android/.gradle/
+**/*.jks
+**/*.keystore
 
-# iOS
-ios/Flutter/App.framework
-ios/Flutter/Flutter.framework
-ios/Flutter/Flutter.podspec
-ios/Flutter/Generated.xcconfig
-ios/Flutter/ephemeral/
-ios/Flutter/app.flx
-ios/Flutter/app.zip
-ios/Flutter/flutter_assets/
-ios/Pods/
-ios/.symlinks/
-ios/Runner/GeneratedPluginRegistrant.*
-
-# Environment secrets
+# iOS signing & environment secrets
+**/*.p12
+**/*.mobileprovision
 config/*.local.json
 .env
 .env.*
