@@ -25,25 +25,25 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
   final Color onWarningContainer;
 
   static const light = AppSemanticColors(
-    success: Color(0xFF1B7A43),
+    success: Color(0xFF047857),
     onSuccess: Color(0xFFFFFFFF),
-    successContainer: Color(0xFFD8F3E2),
-    onSuccessContainer: Color(0xFF0A381D),
-    warning: Color(0xFF9A5B00),
+    successContainer: Color(0xFFDCFCE7),
+    onSuccessContainer: Color(0xFF064E3B),
+    warning: Color(0xFFB45309),
     onWarning: Color(0xFFFFFFFF),
-    warningContainer: Color(0xFFFFEBC7),
-    onWarningContainer: Color(0xFF472800),
+    warningContainer: Color(0xFFFEF3C7),
+    onWarningContainer: Color(0xFF78350F),
   );
 
   static const dark = AppSemanticColors(
-    success: Color(0xFF6DD595),
-    onSuccess: Color(0xFF06381C),
-    successContainer: Color(0xFF144D2B),
-    onSuccessContainer: Color(0xFFD0F5DD),
-    warning: Color(0xFFF6B95E),
-    onWarning: Color(0xFF432600),
-    warningContainer: Color(0xFF5D3700),
-    onWarningContainer: Color(0xFFFFEBC7),
+    success: Color(0xFF10B981),
+    onSuccess: Color(0xFF0A0A0C),
+    successContainer: Color(0xFF064E3B),
+    onSuccessContainer: Color(0xFFD1FAE5),
+    warning: Color(0xFFD97706),
+    onWarning: Color(0xFF0A0A0C),
+    warningContainer: Color(0xFF78350F),
+    onWarningContainer: Color(0xFFFEF3C7),
   );
 
   @override
@@ -95,40 +95,40 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
   }
 }
 
-/// Brand seed & curated neutral surfaces inspired by the original IT Quiz
-/// terracotta (#D48166) and warm charcoal (#373A36), tuned for WCAG AA contrast.
+/// Graphite Pro neutral surfaces (Pure Clean White light & Space Graphite dark)
+/// paired with solid non-neon functional feedback colors, tuned for WCAG AA contrast.
 abstract final class AppPalette {
-  static const Color lightPrimary = Color(0xFFB55638);
+  static const Color lightPrimary = Color(0xFF1D1D1F);
   static const Color lightOnPrimary = Color(0xFFFFFFFF);
-  static const Color lightPrimaryContainer = Color(0xFFFFDBD0);
-  static const Color lightOnPrimaryContainer = Color(0xFF3E1407);
-  static const Color lightSurface = Color(0xFFF7F5F2);
-  static const Color lightSurfaceLow = Color(0xFFFFFFFF);
-  static const Color lightSurfaceHigh = Color(0xFFEDE9E3);
-  static const Color lightOnSurface = Color(0xFF1F211E);
-  static const Color lightOnSurfaceVariant = Color(0xFF545852);
-  static const Color lightOutline = Color(0xFF7B8078);
-  static const Color lightOutlineVariant = Color(0xFFD8D3CB);
-  static const Color lightError = Color(0xFFB3261E);
+  static const Color lightPrimaryContainer = Color(0xFFE8E8ED);
+  static const Color lightOnPrimaryContainer = Color(0xFF1D1D1F);
+  static const Color lightSurface = Color(0xFFFFFFFF);
+  static const Color lightSurfaceLow = Color(0xFFF5F5F7);
+  static const Color lightSurfaceHigh = Color(0xFFE8E8ED);
+  static const Color lightOnSurface = Color(0xFF1D1D1F);
+  static const Color lightOnSurfaceVariant = Color(0xFF515154);
+  static const Color lightOutline = Color(0xFF86868B);
+  static const Color lightOutlineVariant = Color(0xFFE5E5EA);
+  static const Color lightError = Color(0xFFB91C1C);
   static const Color lightOnError = Color(0xFFFFFFFF);
-  static const Color lightErrorContainer = Color(0xFFF9DEDC);
-  static const Color lightOnErrorContainer = Color(0xFF410E0B);
+  static const Color lightErrorContainer = Color(0xFFFEE2E2);
+  static const Color lightOnErrorContainer = Color(0xFF7F1D1D);
 
-  static const Color darkPrimary = Color(0xFFE5957A);
-  static const Color darkOnPrimary = Color(0xFF3E1508);
-  static const Color darkPrimaryContainer = Color(0xFF6B2D1A);
-  static const Color darkOnPrimaryContainer = Color(0xFFFFDBD0);
-  static const Color darkSurface = Color(0xFF191B18);
-  static const Color darkSurfaceLow = Color(0xFF232622);
-  static const Color darkSurfaceHigh = Color(0xFF2E322D);
-  static const Color darkOnSurface = Color(0xFFF1EFEA);
-  static const Color darkOnSurfaceVariant = Color(0xFFC2C6BE);
-  static const Color darkOutline = Color(0xFF8A8F86);
-  static const Color darkOutlineVariant = Color(0xFF3E423C);
-  static const Color darkError = Color(0xFFF2B8B5);
-  static const Color darkOnError = Color(0xFF601410);
-  static const Color darkErrorContainer = Color(0xFF8C1D18);
-  static const Color darkOnErrorContainer = Color(0xFFF9DEDC);
+  static const Color darkPrimary = Color(0xFFF5F5F7);
+  static const Color darkOnPrimary = Color(0xFF0A0A0C);
+  static const Color darkPrimaryContainer = Color(0xFF222226);
+  static const Color darkOnPrimaryContainer = Color(0xFFF5F5F7);
+  static const Color darkSurface = Color(0xFF0A0A0C);
+  static const Color darkSurfaceLow = Color(0xFF161618);
+  static const Color darkSurfaceHigh = Color(0xFF222226);
+  static const Color darkOnSurface = Color(0xFFF5F5F7);
+  static const Color darkOnSurfaceVariant = Color(0xFFA1A1A6);
+  static const Color darkOutline = Color(0xFF6E6E73);
+  static const Color darkOutlineVariant = Color(0xFF2A2A2E);
+  static const Color darkError = Color(0xFFEF4444);
+  static const Color darkOnError = Color(0xFF0A0A0C);
+  static const Color darkErrorContainer = Color(0xFF7F1D1D);
+  static const Color darkOnErrorContainer = Color(0xFFFEE2E2);
 }
 
 extension ThemeSemanticX on BuildContext {

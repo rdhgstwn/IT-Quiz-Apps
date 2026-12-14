@@ -1,6 +1,17 @@
 # IT Quiz
 
-Aplikasi kuis pengetahuan dasar Teknologi Informasi berbasis **Flutter (Android & iOS)** yang berjalan 100% offline. Menyediakan 20 soal pilihan ganda terstruktur, penyimpanan draf otomatis, pembahasan lengkap untuk setiap soal, riwayat skor lokal, serta dukungan tema Terang dan Gelap adaptif.
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=FFFFFF" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart_3-0175C2?style=flat&logo=dart&logoColor=FFFFFF" alt="Dart 3" />
+  <img src="https://img.shields.io/badge/Riverpod-2563EB?style=flat" alt="Riverpod" />
+  <img src="https://img.shields.io/badge/GoRouter-047857?style=flat" alt="GoRouter" />
+  <img src="https://img.shields.io/badge/Material_3-334155?style=flat" alt="Material 3" />
+  <img src="https://img.shields.io/badge/100%25_Offline-B45309?style=flat" alt="100% Offline" />
+</p>
+
+Aplikasi kuis pengetahuan dasar Teknologi Informasi berbasis **Flutter (Android & iOS)** yang berjalan 100% offline. Menyediakan 20 soal pilihan ganda terstruktur, penyimpanan draf otomatis, pembahasan lengkap untuk setiap soal, riwayat skor lokal, serta dukungan tema Terang (*Pure Clean White*) dan Gelap (*Space Graphite*) adaptif.
+
+**[Portofolio (rdhgstwn.vercel.app)](https://rdhgstwn.vercel.app/id/projects/it-quiz-apps)** · **[GitHub (@rdhgstwn)](https://github.com/rdhgstwn)**
 
 ---
 
@@ -18,7 +29,7 @@ Aplikasi kuis pengetahuan dasar Teknologi Informasi berbasis **Flutter (Android 
 - **Draf Otomatis & Perlindungan Progres:** Setiap jawaban langsung tersimpan lokal sehingga aman saat rotasi layar atau aplikasi ditutup mendadak. Tersedia kartu **Lanjutkan Draf** di beranda dan konfirmasi saat menekan tombol *Back* (`PopScope`).
 - **Navigator 20 Soal & Validasi Kirim:** *Bottom sheet* daftar nomor memudahkan lompat antar soal. Jika masih ada soal kosong saat mengirim, dialog konfirmasi memberi pilihan melompat ke soal kosong pertama atau tetap mengirim.
 - **Skor, Pembahasan, & Riwayat Lokal:** Menampilkan skor `0–100`, predikat (*Sangat Baik*, *Bagus*, *Perlu Latihan Lagi*), rincian benar/salah/kosong, ulasan pembahasan per soal, serta halaman **Riwayat Skor** yang dapat dibuka kembali kapan saja.
-- **Tema Adaptif & Responsif:** Mendukung **Sistem / Terang / Gelap** persisten dengan *semantic color tokens* Material 3, aman pada layar HP kecil (`360 dp`) hingga Tablet (`max-width 680 dp`), dan tahan pembesaran font sistem `1.5x`.
+- **Tema Adaptif *Graphite Pro* & Responsif:** Mendukung **Sistem / Terang (`#FFFFFF` / `#F5F5F7`) / Gelap (`#0A0A0C` / `#161618`)** persisten dengan *semantic color tokens* Material 3 dan warna feedback solid (Deep Pine benar, Crimson salah, Amber draf), aman pada layar HP kecil (`360 dp`) hingga Tablet (`max-width 680 dp`), dan tahan pembesaran font sistem `1.5x`.
 
 ---
 
