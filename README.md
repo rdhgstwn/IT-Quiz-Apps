@@ -11,7 +11,7 @@
 
 Aplikasi kuis pengetahuan dasar Teknologi Informasi berbasis **Flutter (Android & iOS)** yang berjalan 100% offline. Menyediakan 20 soal pilihan ganda terstruktur, penyimpanan draf otomatis, pembahasan lengkap untuk setiap soal, riwayat skor lokal, serta dukungan tema Terang (*Pure Clean White*) dan Gelap (*Space Graphite*) adaptif.
 
-**[Portofolio (rdhgstwn.vercel.app)](https://rdhgstwn.vercel.app/id/projects/it-quiz-apps)** · **[GitHub (@rdhgstwn)](https://github.com/rdhgstwn)**
+**[Portofolio (rdhgstwn.my.id)](https://rdhgstwn.my.id/id/projects/it-quiz-apps)** · **[GitHub (@rdhgstwn)](https://github.com/rdhgstwn)**
 
 ---
 
